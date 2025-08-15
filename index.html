@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Web Básica</title>
+
+  <style>
+    /* ====== Estilos básicos integrados ====== */
+    :root{
+      --bg-1: #f6f7fb;
+      --bg-2: #eef0ff;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --accent: #6c63ff;
+    }
+
+    *{ box-sizing: border-box; }
+    html, body{ height: 100%; }
+    body{
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--text);
+      background: linear-gradient(135deg, var(--bg-1), var(--bg-2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card{
+      width: 100%;
+      max-width: 720px;
+      background: var(--card);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    }
+
+    h1{
+      margin: 0 0 8px;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    p{
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .grid{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .box{
+      padding: 16px;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      background: #fafafa;
+    }
+
+    .cta{
+      margin-top: 20px;
+      display: inline-block;
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: default; /* no hace nada, solo se ve como botón */
+      box-shadow: 0 6px 14px rgba(108,99,255,.25);
+    }
+
+    footer{
+      margin-top: 16px;
+      font-size: .875rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 560px){
+      .grid{ grid-template-columns: 1fr; }
+      h1{ font-size: 1.6rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <h1>¡Hola! 👋</h1>
+    <p>Esta es una página web muy básica con estilos integrados. Puedes editar textos, colores y bloques a tu gusto.</p>
+
+    <section class="grid">
+      <div class="box">
+        <strong>Título 1</strong>
+        <p>Un pequeño texto de ejemplo para esta sección.</p>
+      </div>
+      <div class="box">
+        <strong>Título 2</strong>
+        <p>Otro bloque sencillo para mostrar contenido.</p>
+      </div>
+    </section>
+
+    <button class="cta" type="button">Botón de ejemplo</button>
+
+    <footer>© 2025 Mi Web Básica</footer>
+  </main>
+</body>
+</html>
